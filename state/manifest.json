@@ -42,7 +42,7 @@
         "data/kanto/2026-10"
       ],
       "fetched_at": "2026-10-27T06:44:45Z",
-      "last_checked_at": "2026-10-27T06:44:45Z"
+      "last_checked_at": "2026-11-02T00:54:32Z"
     },
     "tohoku": {
       "history": [
@@ -75,7 +75,7 @@
         "data/tohoku/2026-10"
       ],
       "fetched_at": "2026-10-27T06:44:45Z",
-      "last_checked_at": "2026-10-27T06:44:45Z"
+      "last_checked_at": "2026-11-02T00:54:32Z"
     },
     "tokai_hokuriku": {
       "history": [
@@ -114,7 +114,7 @@
         "data/tokai_hokuriku/2026-10"
       ],
       "fetched_at": "2026-10-27T06:44:45Z",
-      "last_checked_at": "2026-10-27T06:44:45Z"
+      "last_checked_at": "2026-11-02T00:54:32Z"
     }
   }
 }
