@@ -22,37 +22,47 @@
             "d1b969036f92c02e85a20771c3e31f05f83fb629ff4b93dfa49614dc83276fb6"
           ],
           "fetched_at": "2026-11-09T05:47:21Z"
+        },
+        {
+          "data_month": "2026-12",
+          "as_of": "2026-12-01",
+          "label": "2026-12",
+          "status": "new",
+          "sha256": [
+            "e99bd8e5f6ab66e1706d79e002ebac2ca1b68e2ff9876e6218550317abbcb106"
+          ],
+          "fetched_at": "2026-12-07T07:34:17Z"
         }
       ],
-      "data_month": "2026-11",
-      "as_of": "2026-11-01",
-      "label": "2026-11",
+      "data_month": "2026-12",
+      "as_of": "2026-12-01",
+      "label": "2026-12",
       "sources": [
         {
-          "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shitei_yakkyoku_r0811.zip",
-          "sha256": "d1b969036f92c02e85a20771c3e31f05f83fb629ff4b93dfa49614dc83276fb6",
-          "size": 4833892
+          "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shitei_yakkyoku_r0812.zip",
+          "sha256": "e99bd8e5f6ab66e1706d79e002ebac2ca1b68e2ff9876e6218550317abbcb106",
+          "size": 4938035
         }
       ],
       "files": [
-        "kanto_2026-11_shitei_yakkyoku_r0811.zip",
-        "kanto_2026-11_085コード内容別一覧表(薬局)茨城r0811.xlsx",
-        "kanto_2026-11_095コード内容別一覧表(薬局)栃木r0811.xlsx",
-        "kanto_2026-11_105コード内容別一覧表(薬局)群馬r0811.xlsx",
-        "kanto_2026-11_115コード内容別一覧表(薬局)埼玉r0811.xlsx",
-        "kanto_2026-11_125コード内容別一覧表(薬局)千葉r0811.xlsx",
-        "kanto_2026-11_135コード内容別一覧表(薬局)東京r0811.xlsx",
-        "kanto_2026-11_145コード内容別一覧表(薬局)神奈川r0811.xlsx",
-        "kanto_2026-11_155コード内容別一覧表(薬局)新潟r0811.xlsx",
-        "kanto_2026-11_195コード内容別一覧表(薬局)山梨r0811.xlsx",
-        "kanto_2026-11_205コード内容別一覧表(薬局)長野r0811.xlsx"
+        "kanto_2026-12_shitei_yakkyoku_r0812.zip",
+        "kanto_2026-12_085コード内容別一覧表(薬局)茨城r0812.xlsx",
+        "kanto_2026-12_095コード内容別一覧表(薬局)栃木r0812.xlsx",
+        "kanto_2026-12_105コード内容別一覧表(薬局)群馬r0812.xlsx",
+        "kanto_2026-12_115コード内容別一覧表(薬局)埼玉r0812.xlsx",
+        "kanto_2026-12_125コード内容別一覧表(薬局)千葉r0812.xlsx",
+        "kanto_2026-12_135コード内容別一覧表(薬局)東京r0812.xlsx",
+        "kanto_2026-12_145コード内容別一覧表(薬局)神奈川r0812.xlsx",
+        "kanto_2026-12_155コード内容別一覧表(薬局)新潟r0812.xlsx",
+        "kanto_2026-12_195コード内容別一覧表(薬局)山梨r0812.xlsx",
+        "kanto_2026-12_205コード内容別一覧表(薬局)長野r0812.xlsx"
       ],
       "storage_refs": [
-        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-11",
-        "data/kanto/2026-11"
+        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-12",
+        "data/kanto/2026-12"
       ],
-      "fetched_at": "2026-11-09T05:47:21Z",
-      "last_checked_at": "2026-11-30T07:39:41Z"
+      "fetched_at": "2026-12-07T07:34:17Z",
+      "last_checked_at": "2026-12-07T07:34:17Z"
     },
     "tohoku": {
       "history": [
@@ -95,7 +105,7 @@
         "data/tohoku/2026-11"
       ],
       "fetched_at": "2026-11-09T05:47:21Z",
-      "last_checked_at": "2026-11-30T07:39:41Z"
+      "last_checked_at": "2026-12-07T07:34:17Z"
     },
     "tokai_hokuriku": {
       "history": [
@@ -118,33 +128,43 @@
             "9b498a1a4210ab657bdb2a2ba5346570911ccb386a80b6ddb03da7654d9adf78"
           ],
           "fetched_at": "2026-11-09T05:47:21Z"
+        },
+        {
+          "data_month": "2026-12",
+          "as_of": "2026-12-01",
+          "label": "2026-12",
+          "status": "new",
+          "sha256": [
+            "f54bae3bdb78c33badccfa04b7189b25b6e7d2228c0d0a9fec57a1be1d79ed9a"
+          ],
+          "fetched_at": "2026-12-07T07:34:17Z"
         }
       ],
-      "data_month": "2026-11",
-      "as_of": "2026-11-01",
-      "label": "2026-11",
+      "data_month": "2026-12",
+      "as_of": "2026-12-01",
+      "label": "2026-12",
       "sources": [
         {
-          "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2611-01-04.zip",
-          "sha256": "9b498a1a4210ab657bdb2a2ba5346570911ccb386a80b6ddb03da7654d9adf78",
-          "size": 1614645
+          "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2612-01-04.zip",
+          "sha256": "f54bae3bdb78c33badccfa04b7189b25b6e7d2228c0d0a9fec57a1be1d79ed9a",
+          "size": 1616619
         }
       ],
       "files": [
-        "tokai_hokuriku_2026-11_2611-01-04.zip",
-        "tokai_hokuriku_2026-11_2611(三重薬局)コード内容別医療機関一覧表.xlsx",
-        "tokai_hokuriku_2026-11_2611(富山薬局)コード内容別医療機関一覧表.xlsx",
-        "tokai_hokuriku_2026-11_2611(岐阜薬局)コード内容別医療機関一覧表.xlsx",
-        "tokai_hokuriku_2026-11_2611(愛知薬局)コード内容別医療機関一覧表.xlsx",
-        "tokai_hokuriku_2026-11_2611(石川薬局)コード内容別医療機関一覧表.xlsx",
-        "tokai_hokuriku_2026-11_2611(静岡薬局)コード内容別医療機関一覧表.xlsx"
+        "tokai_hokuriku_2026-12_2612-01-04.zip",
+        "tokai_hokuriku_2026-12_2612(三重薬局)コード内容別医療機関一覧表.xlsx",
+        "tokai_hokuriku_2026-12_2612(富山薬局)コード内容別医療機関一覧表.xlsx",
+        "tokai_hokuriku_2026-12_2612(岐阜薬局)コード内容別医療機関一覧表.xlsx",
+        "tokai_hokuriku_2026-12_2612(愛知薬局)コード内容別医療機関一覧表.xlsx",
+        "tokai_hokuriku_2026-12_2612(石川薬局)コード内容別医療機関一覧表.xlsx",
+        "tokai_hokuriku_2026-12_2612(静岡薬局)コード内容別医療機関一覧表.xlsx"
       ],
       "storage_refs": [
-        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-11",
-        "data/tokai_hokuriku/2026-11"
+        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-12",
+        "data/tokai_hokuriku/2026-12"
       ],
-      "fetched_at": "2026-11-09T05:47:21Z",
-      "last_checked_at": "2026-11-30T07:39:41Z"
+      "fetched_at": "2026-12-07T07:34:17Z",
+      "last_checked_at": "2026-12-07T07:34:17Z"
     }
   }
 }
