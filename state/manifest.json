@@ -62,7 +62,7 @@
         "data/kanto/2026-12"
       ],
       "fetched_at": "2026-12-07T07:34:17Z",
-      "last_checked_at": "2026-12-07T07:34:17Z"
+      "last_checked_at": "2026-12-14T13:35:04Z"
     },
     "tohoku": {
       "history": [
@@ -85,27 +85,37 @@
             "c0feb00596d66ee1551c4a818c13cd27e0ffa6558a2a52acd076de1c5180ec5f"
           ],
           "fetched_at": "2026-11-09T05:47:21Z"
+        },
+        {
+          "data_month": "2026-12",
+          "as_of": "2026-12-01",
+          "label": "2026-12",
+          "status": "new",
+          "sha256": [
+            "2cd0a72a8d3e764fa4d642cff47483e180cfd8388845b52fb7f502e857d468b5"
+          ],
+          "fetched_at": "2026-12-14T13:35:04Z"
         }
       ],
-      "data_month": "2026-11",
-      "as_of": "2026-11-01",
-      "label": "2026-11",
+      "data_month": "2026-12",
+      "as_of": "2026-12-01",
+      "label": "2026-12",
       "sources": [
         {
-          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/shitei-touhoku-yakkyoku-r0811.xlsx",
-          "sha256": "c0feb00596d66ee1551c4a818c13cd27e0ffa6558a2a52acd076de1c5180ec5f",
-          "size": 1520687
+          "url": "https://kouseikyoku.mhlw.go.jp/tohoku/shitei-touhoku-yakkyoku-r0812.xlsx",
+          "sha256": "2cd0a72a8d3e764fa4d642cff47483e180cfd8388845b52fb7f502e857d468b5",
+          "size": 1521422
         }
       ],
       "files": [
-        "tohoku_2026-11_shitei-touhoku-yakkyoku-r0811.xlsx"
+        "tohoku_2026-12_shitei-touhoku-yakkyoku-r0812.xlsx"
       ],
       "storage_refs": [
-        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-11",
-        "data/tohoku/2026-11"
+        "https://github.com/dkamekame/pharmacy-collector/releases/tag/data-2026-12",
+        "data/tohoku/2026-12"
       ],
-      "fetched_at": "2026-11-09T05:47:21Z",
-      "last_checked_at": "2026-12-07T07:34:17Z"
+      "fetched_at": "2026-12-14T13:35:04Z",
+      "last_checked_at": "2026-12-14T13:35:04Z"
     },
     "tokai_hokuriku": {
       "history": [
@@ -164,7 +174,7 @@
         "data/tokai_hokuriku/2026-12"
       ],
       "fetched_at": "2026-12-07T07:34:17Z",
-      "last_checked_at": "2026-12-07T07:34:17Z"
+      "last_checked_at": "2026-12-14T13:35:04Z"
     }
   }
 }
